@@ -1,6 +1,7 @@
 ## Functional Requirements
 1. The system shall be able to recognize obstacles on the route.
-1. The system shall be able make the vehicle pass by obstacles.
+1. The system shall be able make the vehicle pass the obstacles.
+1. The system shall be able to continue on the route after passing the obstacle.
 
 ## Non-Functional Requirements
 
