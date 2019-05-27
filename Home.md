@@ -7,18 +7,5 @@ Team leader is Emanuel Dellsén (emanuel.dellsen@gmail.com)
 
 [Prototype of mobile interface](https://balsamiq.cloud/s7uk66o/pkijj7t)
 
-## Branches
-
-* Master
-* Dev
-
-* features/basic-obstacle-avoidance
-* features/control-car
-* features/predetermined-route
-* features/select-route
-* features/design-route
-* features/loop-reverse-route
-* features/handle-obstacles
-
 ## Commit to feature branch
 [Instructions](https://docs.google.com/document/d/1kzX0688PWJroMyr9ZY-7GKlOvwI53NKyW6q_l0--EIM/edit#)
