@@ -3,7 +3,7 @@ Welcome to HAJKENs wiki for the mini project of DIT112 at Gothenburg University.
 
 Team leader is Emanuel Dellsén (emanuel.dellsen@gmail.com)
 Team members are: 
-Niklas Möller (niklasxmoller@gmail.com) 
+\n Niklas Möller (niklasxmoller@gmail.com) 
 Hartmut Fischer (gusfisha@student.gu.se) 
 Jonatan Vaara (jonatan.vaara94@gmail.com) 
 Alexander Strand (gusstralg@student.gu.se) 
