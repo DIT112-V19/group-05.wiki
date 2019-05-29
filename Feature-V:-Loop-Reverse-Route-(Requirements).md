@@ -6,3 +6,7 @@
 ## Non-Functional Requirements
 
 1. The repeated route should resemble the original route by 90% (meaning measuring - sensor error adaption).
+
+## Example
+
+A security guards sets the driving repetion for 3 and the vehicle perfoms the desired route
