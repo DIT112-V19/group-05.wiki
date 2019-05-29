@@ -9,4 +9,4 @@
 
 ## Example
 
-A security guards sets the driving repetion for 3 and the vehicle perfoms the desired route
+A security guards sets the driving repetion for 3 and the vehicle perfoms the desired route 3 times.
