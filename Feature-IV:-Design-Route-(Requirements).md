@@ -6,3 +6,7 @@
 1. The system shall allow a user to save a created route
 
 ## Non-Functional Requirements
+
+## Example
+
+A security guard draw the route he/she wants the vehicle to drive, sets the speed. The generated route is displayed for the security guard and he/she saves it. 
