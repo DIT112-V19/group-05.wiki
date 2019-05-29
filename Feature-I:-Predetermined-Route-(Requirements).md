@@ -9,4 +9,4 @@
 ## Non-functional Requirements:
 
 ## Example
-A security guard has chosen 
+The vehicle has received a pre-determined route from the application, the vehicle perfoms the commands to drive the route. 
